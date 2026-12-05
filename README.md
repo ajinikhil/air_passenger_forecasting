@@ -28,12 +28,15 @@ The plots include:
 * [Auto Correlation Function (ACF) and Partial Auto Correlation Function (PACF)](/plots/ACF_PCF_plot.png)
 * [Passenger trend from 1981 to 2025](/plots/passenger_trend.png)
 * [Seasonal decomposition plot (includes trend, seasonality, and residuals)](/plots/diagnostics_plot.png)
-* []
+* [Train-Test Split: Actual vs. Predicted Passenger Counts](/plots/train_forecast.png)
+* [Forecast till October 2027](/plots/future_forecast_plot.png)
+* [Automated forecast](/plots/automated_forecast.png)
+* [Model diagnostics](/plots/diagnostics_plot.png)
 ___
 
 
-> ### License
-> This project is licensed under [MIT License](LICENSE)
+## License
+This project is licensed under [MIT License](LICENSE)
 
 
 ---
