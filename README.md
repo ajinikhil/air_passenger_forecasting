@@ -1,17 +1,20 @@
-# Aviation Passenger Forecasting Canada 
+# Air Passenger Forecasting
 
 
 ---
 > [!IMPORTANT]
 > This project is made using the data published by [`Stats Canada`](https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2310007901)
+> I am currenly working on forecasting the passenger volume after considering econnomic factors
 
-## analysis.ipynb
+## Notebooks
+
+### [analysis.ipynb](/script/analysis.ipynb)
 
 The notebook [analysis.ipynb](/script/analysis.ipynb) is used to forecarst and document the process. it uses data from January 1981 to October 2025. the dataset used for this specific analysis can be found [here](/dataset/dataset.csv).
 
 The notebook is documented and explains steps.
 
-## automated_forecasting.ipynb
+### [automated_forecasting.ipynb](/script/automated_forecasting.ipynb)
 
 To automate the forecasting I combined statistics canada Statistics Canada Web Data Service (WDS) API and github actions.
 
@@ -34,6 +37,11 @@ The plots include:
 * [Model diagnostics](/plots/diagnostics_plot.png)
 ___
 
+## Evaluation Metrics (analysis.ipynb)
+
+* Mean Absolute Percentage Error (MAPE): ~3.13
+
+* Root Mean Square Error (RMSE): ~319817.3
 
 ## License
 This project is licensed under [MIT License](LICENSE)
